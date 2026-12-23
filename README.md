@@ -74,6 +74,17 @@ claude --plugin-dir .
 Then use `/qym-small-business-1099-basics:small-business-1099-basics`, or ask
 in plain language.
 
+### Claude Code — from the plugin marketplace
+
+In a Claude Code session, run:
+
+```
+/plugin marketplace add qkneal/qym-studio-small-business-1099-basics
+/plugin install qym-small-business-1099-basics@qym-studio-skills
+```
+
+The repo is both a plugin and a marketplace (`.claude-plugin/marketplace.json`).
+
 ### Other Agent Skills-compatible assistants
 
 Copy the `small-business-1099-basics/` folder into your assistant's skills
