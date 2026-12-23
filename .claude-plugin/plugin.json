@@ -1,0 +1,6 @@
+{
+  "name": "qym-small-business-1099-basics",
+  "description": "Free QYM Studio skill: W-9, 1099-NEC, and 1099-K basics for U.S. small business owners. General information, not tax advice.",
+  "version": "1.0.0",
+  "skills": ["./small-business-1099-basics"]
+}
