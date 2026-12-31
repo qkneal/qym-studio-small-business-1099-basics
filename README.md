@@ -114,7 +114,7 @@ dependencies.
 
 If you would also like help organizing the numbers behind the paperwork,
 QYM Studio publishes a separate paid product: the **US Small Business
-Spreadsheet Toolkit** (US$24). It includes three Excel templates — an IFTA
+Spreadsheet Toolkit** (US$15). It includes three Excel templates — an IFTA
 quarterly worksheet, a contractor quote & cost estimator, and an ecommerce
 bookkeeping workbook — plus a short guide. It is optional and is not needed to
 use this free skill.
